@@ -1,0 +1,1 @@
+import{j as o}from"./index-DTnnAWWI.js";import{O as t}from"./OnboardingStep-BlXC8pG_.js";import"./Ads-Bu3WmdbS.js";const s=()=>o.jsx(t,{stepNum:5,total:6,question:"What kind of girls attract you?",options:[{emoji:"👱‍♀️",label:"Blondes"},{emoji:"👩",label:"Brunettes"},{emoji:"👩‍🦰",label:"Redheads"}],nextTo:"/onboarding/6"});export{s as component};

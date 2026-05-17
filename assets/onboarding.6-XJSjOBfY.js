@@ -1,0 +1,1 @@
+import{j as o}from"./index-DTnnAWWI.js";import{O as t}from"./OnboardingStep-BlXC8pG_.js";import"./Ads-Bu3WmdbS.js";const m=()=>o.jsx(t,{stepNum:6,total:6,question:"What type of girls do you like?",options:[{emoji:"👠",label:"Slim"},{emoji:"🍒",label:"Curvy"},{emoji:"💪",label:"Athletic"}],nextTo:"/result"});export{m as component};
